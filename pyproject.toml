@@ -24,7 +24,7 @@ dependencies = [
     "structlog~=25.3",
     "toml~=0.10",
     "typing_extensions~=4.13",
-    "ujson~=5.10",
+    "ujson~=6.0",
     "uvicorn~=0.35",
     "wcmatch==10.*",
     "requests>=2.33,<3",
